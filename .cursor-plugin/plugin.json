@@ -1,8 +1,8 @@
 {
   "name": "infrabello",
   "displayName": "Infrabello",
-  "version": "0.2.0",
-  "description": "Read roof measurement reports and blueprint takeoffs, build draft proposals from your templates, check jobs, customers, estimates and schedules, and add notes, tasks, leads, tags, and appointments or move a job's stage right from chat. Sign in with your own Infrabello login. Nothing is deleted, and Grok never sends a draft: you review and send it in Infrabello. Grok never messages customers itself and fires no instant automations, but the company's own timed rules (time in stage, inactivity) still run as usual and can contact customers.",
+  "version": "0.3.0",
+  "description": "Read roof measurement reports and blueprint takeoffs, build draft proposals and material orders from your templates, and look up jobs, customers, photos, weather, estimates, schedules, and quiet leads right from chat. Add notes, tasks, follow-ups, leads, tags, appointments, revised draft estimates, and draft invoices, move a job's stage, or edit notes, tasks, customers, and unsent drafts. Sign in with your own Infrabello login. Nothing is ever deleted, and Grok never sends a draft to a customer or supplier—you review and send it in Infrabello. Grok never messages customers itself and fires no instant automations, but your company's own timed rules still run as usual.",
   "author": {
     "name": "DayTay Inc.",
     "email": "support@infrabello.com"
